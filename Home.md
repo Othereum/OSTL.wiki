@@ -1,1 +1,1 @@
-Thank you for your interest in OSTL! This wiki describes the implementation progress of OSTL. Each page represents a header file in STL. A page is created only if at least one of the specifications of that header file is implemented.
+Thank you for your interest in OSTL!
